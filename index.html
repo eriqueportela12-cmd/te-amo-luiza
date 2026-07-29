@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a Minha Luiza ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation: gradient 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.texto{
+    text-align:left;
+    line-height:1.8;
+    font-size:1.05rem;
+    margin-bottom:30px;
+}
+
+.botoes{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+button{
+    border:none;
+    padding:15px 25px;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.btn1{
+    background:white;
+    color:#a64ac9;
+}
+
+.btn2{
+    background:#ff4f81;
+    color:white;
+}
+
+.caixa{
+    margin-top:25px;
+    display:none;
+    background:rgba(255,255,255,0.15);
+    border-radius:15px;
+    padding:20px;
+    text-align:left;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Para a Minha Luiza ❤️</h1>
+
+<div class="texto">
+<p>
+Então, meu amor...
+</p>
+
+<br>
+
+<p>
+Luiza, você é e sempre será a melhor pessoa que já passou pela minha vida.
+Talvez eu esteja sendo emocionado, mas essa é a minha forma de te amar:
+sendo intenso e verdadeiro.
+</p>
+
+<br>
+
+<p>
+Eu sei que não sou perfeito, mas todos os dias quero ser uma pessoa melhor por você e para você.
+Talvez eu não seja o seu primeiro amor, mas, se você me permitir, quero ser o seu último.
+</p>
+
+<br>
+
+<p>
+O que nós temos vai muito além de um simples amor. É uma conexão enorme,
+daquelas que mudam a vida da gente. Foi isso que fez eu me apaixonar por você
+de um jeito que eu nunca imaginei.
+</p>
+
+<br>
+
+<p>
+Eu fiz esse site para tentar mostrar um pouquinho do quanto eu te amo.
+Nenhum texto consegue explicar tudo o que eu sinto, mas espero que cada palavra
+aqui faça você perceber o quanto é especial para mim.
+</p>
+
+<br>
+
+<p>
+Prometo fazer muitos outros sites para você, sempre tentando melhorar e colocando
+um pedacinho do meu coração em cada detalhe.
+</p>
+
+<br>
+
+<p>
+Enfim, meu amor, espero que você tenha gostado.
+Obrigado por existir e por fazer meus dias muito mais felizes.
+</p>
+
+<br>
+
+<p>
+Eu te amo muito e nunca quero perder você.
+</p>
+
+<br>
+
+<p><strong>Com todo o meu amor,<br>Ass.: Seu amor ❤️</strong></p>
+</div>
+
+<div class="botoes">
+<button class="btn1" onclick="mostrarElogios()">✨ 25 Coisas Lindas Sobre Você</button>
+<button class="btn2" onclick="mostrarAmor()">❤️ 25 Motivos Pelos Quais Eu Te Amo</button>
+</div>
+
+<div id="conteudo" class="caixa"></div>
+
+</div>
+
+<script>
+
+const elogios = [
+"Seu sorriso ilumina qualquer lugar",
+"Você é linda",
+"Você é incrível",
+"Você é carinhosa",
+"Você é inteligente",
+"Você é divertida",
+"Você é especial",
+"Você é encantadora",
+"Você é maravilhosa",
+"Você é única",
+"Você é gentil",
+"Você é forte",
+"Você é determinada",
+"Você é talentosa",
+"Você é fofa",
+"Você é elegante",
+"Você é inspiradora",
+"Você é brilhante",
+"Você é simpática",
+"Você é atenciosa",
+"Você é doce",
+"Você é admirável",
+"Você é perfeita do seu jeito",
+"Você tem um coração lindo",
+"Você é a pessoa mais linda que eu conheço"
+];
+
+const amor = [
+"Eu amo conversar com você",
+"Eu amo ouvir sua voz",
+"Eu amo seu jeito",
+"Eu amo seu sorriso",
+"Eu amo seu olhar",
+"Eu amo quando você ri",
+"Eu amo pensar em você",
+"Eu amo passar tempo com você",
+"Eu amo seus detalhes",
+"Eu amo sua companhia",
+"Eu amo sua personalidade",
+"Eu amo sua sinceridade",
+"Eu amo sua presença",
+"Eu amo como você me faz feliz",
+"Eu amo nossos momentos",
+"Eu amo nossos planos",
+"Eu amo sonhar com nosso futuro",
+"Eu amo cuidar de você",
+"Eu amo estar ao seu lado",
+"Eu amo fazer você sorrir",
+"Eu amo a conexão que temos",
+"Eu amo quem eu sou quando estou com você",
+"Eu amo tudo que vivemos",
+"Eu amo cada dia ao seu lado",
+"Eu amo você mais do que consigo explicar"
+];
+
+function mostrarElogios(){
+let html = "<h2>✨ 25 Coisas Lindas Sobre Você</h2><br><ul>";
+elogios.forEach(item => {
+html += `<li>${item}</li>`;
+});
+html += "</ul>";
+document.getElementById("conteudo").style.display="block";
+document.getElementById("conteudo").innerHTML=html;
+}
+
+function mostrarAmor(){
+let html = "<h2>❤️ 25 Motivos Pelos Quais Eu Te Amo</h2><br><ul>";
+amor.forEach(item => {
+html += `<li>${item}</li>`;
+});
+html += "</ul>";
+document.getElementById("conteudo").style.display="block";
+document.getElementById("conteudo").innerHTML=html;
+}
+
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a Minha Luiza ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation: gradient 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.texto{
+    text-align:left;
+    line-height:1.8;
+    font-size:1.05rem;
+    margin-bottom:30px;
+}
+
+.botoes{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+button{
+    border:none;
+    padding:15px 25px;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.btn1{
+    background:white;
+    color:#a64ac9;
+}
+
+.btn2{
+    background:#ff4f81;
+    color:white;
+}
+
+.caixa{
+    margin-top:25px;
+    display:none;
+    background:rgba(255,255,255,0.15);
+    border-radius:15px;
+    padding:20px;
+    text-align:left;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Para a Minha Luiza ❤️</h1>
+
+<div class="texto">
+<p>
+Então, meu amor...
+</p>
+
+<br>
+
+<p>
+Luiza, você é e sempre será a melhor pessoa que já passou pela minha vida.
+Talvez eu esteja sendo emocionado, mas essa é a minha forma de te amar:
+sendo intenso e verdadeiro.
+</p>
+
+<br>
+
+<p>
+Eu sei que não sou perfeito, mas todos os dias quero ser uma pessoa melhor por você e para você.
+Talvez eu não seja o seu primeiro amor, mas, se você me permitir, quero ser o seu último.
+</p>
+
+<br>
+
+<p>
+O que nós temos vai muito além de um simples amor. É uma conexão enorme,
+daquelas que mudam a vida da gente. Foi isso que fez eu me apaixonar por você
+de um jeito que eu nunca imaginei.
+</p>
+
+<br>
+
+<p>
+Eu fiz esse site para tentar mostrar um pouquinho do quanto eu te amo.
+Nenhum texto consegue explicar tudo o que eu sinto, mas espero que cada palavra
+aqui faça você perceber o quanto é especial para mim.
+</p>
+
+<br>
+
+<p>
+Prometo fazer muitos outros sites para você, sempre tentando melhorar e colocando
+um pedacinho do meu coração em cada detalhe.
+</p>
+
+<br>
+
+<p>
+Enfim, meu amor, espero que você tenha gostado.
+Obrigado por existir e por fazer meus dias muito mais felizes.
+</p>
+
+<br>
+
+<p>
+Eu te amo muito e nunca quero perder você.
+</p>
+
+<br>
+
+<p><strong>Com todo o meu amor,<br>Ass.: Seu amor ❤️</strong></p>
+</div>
+
+<div class="botoes">
+<button class="btn1" onclick="mostrarElogios()">✨ 25 Coisas Lindas Sobre Você</button>
+<button class="btn2" onclick="mostrarAmor()">❤️ 25 Motivos Pelos Quais Eu Te Amo</button>
+</div>
+
+<div id="conteudo" class="caixa"></div>
+
+</div>
+
+<script>
+
+const elogios = [
+"Seu sorriso ilumina qualquer lugar",
+"Você é linda",
+"Você é incrível",
+"Você é carinhosa",
+"Você é inteligente",
+"Você é divertida",
+"Você é especial",
+"Você é encantadora",
+"Você é maravilhosa",
+"Você é única",
+"Você é gentil",
+"Você é forte",
+"Você é determinada",
+"Você é talentosa",
+"Você é fofa",
+"Você é elegante",
+"Você é inspiradora",
+"Você é brilhante",
+"Você é simpática",
+"Você é atenciosa",
+"Você é doce",
+"Você é admirável",
+"Você é perfeita do seu jeito",
+"Você tem um coração lindo",
+"Você é a pessoa mais linda que eu conheço"
+];
+
+const amor = [
+"Eu amo conversar com você",
+"Eu amo ouvir sua voz",
+"Eu amo seu jeito",
+"Eu amo seu sorriso",
+"Eu amo seu olhar",
+"Eu amo quando você ri",
+"Eu amo pensar em você",
+"Eu amo passar tempo com você",
+"Eu amo seus detalhes",
+"Eu amo sua companhia",
+"Eu amo sua personalidade",
+"Eu amo sua sinceridade",
+"Eu amo sua presença",
+"Eu amo como você me faz feliz",
+"Eu amo nossos momentos",
+"Eu amo nossos planos",
+"Eu amo sonhar com nosso futuro",
+"Eu amo cuidar de você",
+"Eu amo estar ao seu lado",
+"Eu amo fazer você sorrir",
+"Eu amo a conexão que temos",
+"Eu amo quem eu sou quando estou com você",
+"Eu amo tudo que vivemos",
+"Eu amo cada dia ao seu lado",
+"Eu amo você mais do que consigo explicar"
+];
+
+function mostrarElogios(){
+let html = "<h2>✨ 25 Coisas Lindas Sobre Você</h2><br><ul>";
+elogios.forEach(item => {
+html += `<li>${item}</li>`;
+});
+html += "</ul>";
+document.getElementById("conteudo").style.display="block";
+document.getElementById("conteudo").innerHTML=html;
+}
+
+function mostrarAmor(){
+let html = "<h2>❤️ 25 Motivos Pelos Quais Eu Te Amo</h2><br><ul>";
+amor.forEach(item => {
+html += `<li>${item}</li>`;
+});
+html += "</ul>";
+document.getElementById("conteudo").style.display="block";
+document.getElementById("conteudo").innerHTML=html;
+}
+
+</script>
+
+</body>
+</html>
